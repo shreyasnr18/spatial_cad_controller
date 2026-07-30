@@ -1,0 +1,15 @@
+# Environment & Secret Keys
+.env
+
+# Python Caches
+__pycache__/
+*.pyc
+
+# Model Binaries & Heavy Weights (Downloaded automatically at runtime)
+*.task
+*.onnx
+*.npy
+
+# OS Files
+Thumbs.db
+.DS_Store
