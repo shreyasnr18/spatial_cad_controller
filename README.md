@@ -4,7 +4,7 @@ An industrial-grade spatial perception workstation built in Python. It features 
 
 ---
 
-## 📸 Real-Time 3D Facial Sculpting Showcase
+##  Real-Time 3D Facial Sculpting Showcase
 
 The system extracts 478 3D spatial facial landmarks and applies dense AI depth warping to capture unique facial topography, nose structure, eye socket depth, and expressive deformations in real time.
 
@@ -16,7 +16,7 @@ The system extracts 478 3D spatial facial landmarks and applies dense AI depth w
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
 - **Dense 3D Facial Digital Twin:** Captures millimeter-scale facial volume, mouth deformation, and head yaw/pitch/roll rotations at high FPS.
 - **AI Monocular Depth Warping:** Integrates MiDaS neural depth estimation to warp MediaPipe topological meshes for individual facial features.
@@ -27,7 +27,7 @@ The system extracts 478 3D spatial facial landmarks and applies dense AI depth w
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### 1. Installation
 Clone the repository and install required dependencies:
